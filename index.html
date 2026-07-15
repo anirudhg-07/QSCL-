@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QSCL - The Future of Secure Communication</title>
+  <meta name="description" content="QSCL delivers quantum-safe communication built for a quantum-secure future." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+        <path d="M16 2L28 8V24L16 30L4 24V8Z" stroke="#4F46E5" stroke-width="2" fill="none"/>
+        <path d="M16 8L22 11V21L16 24L10 21V11Z" fill="#4F46E5" opacity="0.7"/>
+        <circle cx="16" cy="16" r="3" fill="#818CF8"/>
+      </svg>
+      <div class="logo-wordmark">
+        <span class="logo-qscl">QSCL</span>
+        <span class="logo-sub">BY NAMO LABS</span>
+      </div>
+    </a>
+
+    <div class="nav-links" id="navLinks">
+      <div class="nav-dd">
+        <a class="nav-link">Products <span class="chevron">&#9660;</span></a>
+        <div class="dd-menu">
+          <a href="#" class="dd-item"><span>&#128272;</span><div><b>Quantum SDK</b><small>Post-quantum APIs</small></div></a>
+          <a href="#" class="dd-item"><span>&#128273;</span><div><b>Key Management</b><small>Enterprise key vault</small></div></a>
+          <a href="#" class="dd-item"><span>&#128225;</span><div><b>Secure Channels</b><small>E2E encrypted comms</small></div></a>
+        </div>
+      </div>
+      <div class="nav-dd">
+        <a class="nav-link">Solutions <span class="chevron">&#9660;</span></a>
+        <div class="dd-menu">
+          <a href="#" class="dd-item"><span>&#127970;</span><div><b>Finance</b><small>Banking security</small></div></a>
+          <a href="#" class="dd-item"><span>&#127973;</span><div><b>Healthcare</b><small>HIPAA encryption</small></div></a>
+          <a href="#" class="dd-item"><span>&#127963;</span><div><b>Government</b><small>National protection</small></div></a>
+        </div>
+      </div>
+      <div class="nav-dd">
+        <a class="nav-link">Developers <span class="chevron">&#9660;</span></a>
+        <div class="dd-menu">
+          <a href="#" class="dd-item"><span>&#128216;</span><div><b>Documentation</b><small>Guides & API refs</small></div></a>
+          <a href="#" class="dd-item"><span>&#9881;</span><div><b>SDK & APIs</b><small>Build with QSCL</small></div></a>
+        </div>
+      </div>
+      <a href="#" class="nav-link">Resources</a>
+      <a href="#" class="nav-link">Pricing</a>
+    </div>
+
+    <div class="nav-right">
+      <button class="nav-icon-btn" aria-label="Settings">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+      </button>
+      <a href="#" class="btn-cta" id="navCta">GET STARTED &#8594;</a>
+    </div>
+
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <canvas id="meshCanvas"></canvas>
+  <div class="hero-content">
+    <h1 class="hero-title reveal-up">
+      THE FUTURE OF<br/>SECURE COMMUNICATION
+    </h1>
+    <a href="#" class="btn-hero reveal-up delay-1">GET STARTED &#8594;</a>
+  </div>
+</section>
+
+<!-- ===== FEATURES BENTO ===== -->
+<section class="bento-section" id="features">
+  <div class="bento-grid">
+
+    <!-- LEFT DARK COLUMN -->
+    <div class="bento-left">
+
+      <!-- Card 1: Quantum-Safe Encryption (dark) -->
+      <div class="bcard bcard-dark reveal-up">
+        <div class="bcard-tag">Quantum-Safe Encryption</div>
+        <p class="bcard-desc">Find no-compromise encryption using post-quantum algorithms.</p>
+        <div class="enc-demo">
+          <div class="enc-item">
+            <div class="enc-icon">&#128274;</div>
+            <div class="enc-info">
+              <div class="enc-label">ML-KEM</div>
+              <div class="enc-status">&#10003; Verified</div>
+            </div>
+          </div>
+          <div class="enc-chip">AES-256-GCM Encryption</div>
+        </div>
+      </div>
+
+      <!-- Card 2: Developer First SDK (dark) -->
+      <div class="bcard bcard-dark reveal-up delay-1">
+        <div class="bcard-tag">Developer First SDK &amp; APIs</div>
+        <p class="bcard-desc">Easy to integrate. Built for modern applications.</p>
+        <div class="code-demo">
+          <div class="cd-line"><span class="cd-comment">// TypeScript Native Fast</span></div>
+          <div class="cd-line"><span class="cd-kw">import</span> <span class="cd-str">QSCL</span> <span class="cd-kw">from</span> <span class="cd-str">"@qscl/sdk"</span></div>
+          <div class="cd-line"><span class="cd-kw">const</span> <span class="cd-var">enc</span> = <span class="cd-kw">await</span> <span class="cd-fn">QSCL</span>.encrypt(<span class="cd-str">msg</span>)</div>
+          <div class="cd-line"><span class="cd-kw">await</span> <span class="cd-fn">send</span>(<span class="cd-var">enc</span>)</div>
+          <div class="cd-line"><span class="cd-kw">const</span> <span class="cd-var">secure</span> = <span class="cd-kw">await</span> <span class="cd-fn">QSCL</span>.send.encryption</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CENTER CONTENT -->
+    <div class="bento-center reveal-up delay-1">
+      <h2 class="center-title">Quantum-Safe<br/><span class="center-accent">Communication<br/>Layer</span></h2>
+      <p class="center-desc">Secure your infrastructure with post-quantum cryptography built for the future.</p>
+      <a href="#" class="btn-hero">GET STARTED &#8594;</a>
+      <div class="mesh-mini">
+        <canvas id="miniMeshCanvas"></canvas>
+      </div>
+    </div>
+
+    <!-- RIGHT LIGHT COLUMN -->
+    <div class="bento-right">
+
+      <!-- Card 3: Secure Key Management (light) -->
+      <div class="bcard bcard-light reveal-up delay-1">
+        <div class="bcard-tag-dark">Secure Key Management</div>
+        <p class="bcard-desc-dark">Generate, store, rotate, and manage keys with enterprise-grade security.</p>
+        <div class="key-table">
+          <div class="kt-header">
+            <span class="kt-sup">Key Management</span>
+            <span class="kt-badge">&#128274; Secure</span>
+          </div>
+          <div class="kt-row header">
+            <span>Name</span><span>Regions</span><span>Status</span>
+          </div>
+          <div class="kt-row">
+            <span>My-C1Mv</span><span>ML-USA</span><span class="kt-ok">Active</span>
+          </div>
+          <div class="kt-row">
+            <span>Na-C1Mo</span><span>ML-USA</span><span class="kt-ok">Active</span>
+          </div>
+          <div class="kt-row">
+            <span>Ke-C1M4</span><span>AU3 S3 S08</span><span class="kt-ok">Active</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: Built for Every Industry (light) -->
+      <div class="bcard bcard-light reveal-up delay-2">
+        <div class="bcard-tag-dark">Built for Every Industry</div>
+        <p class="bcard-desc-dark">Protect enterprise infrastructure across multiple industry use cases.</p>
+        <div class="industry-icons">
+          <div class="ind-item"><div class="ind-icon">&#127970;</div><span>Finance</span></div>
+          <div class="ind-item"><div class="ind-icon">&#127973;</div><span>Healthcare</span></div>
+          <div class="ind-item"><div class="ind-icon">&#127963;</div><span>Government</span></div>
+          <div class="ind-item"><div class="ind-icon">&#9601;</div><span>Cloud</span></div>
+          <div class="ind-item"><div class="ind-icon">&#128268;</div><span>IoT</span></div>
+          <div class="ind-item"><div class="ind-icon">&#127758;</div><span>Telecom</span></div>
+          <div class="ind-item"><div class="ind-icon">&#128225;</div><span>Telecom</span></div>
+          <div class="ind-item"><div class="ind-icon">&#128640;</div><span>More</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== QUANTUM SECURE SECTION ===== -->
+<section class="qs-section" id="quantum">
+  <canvas id="qsCanvas"></canvas>
+  <!-- 3D floating spheres -->
+  <div class="qs-sphere qs-s1"></div>
+  <div class="qs-sphere qs-s2"></div>
+  <div class="qs-sphere qs-s3"></div>
+  <div class="qs-torus qs-t1"></div>
+
+  <div class="qs-inner">
+    <a href="#" class="btn-cta-sm">GET STARTED &#8594;</a>
+    <div class="qs-menu-icon">&#9776;</div>
+    <h2 class="qs-title">BUILT FOR A<br/><span class="qs-accent">QUANTUM-SECURE<br/>FUTURE</span></h2>
+  </div>
+</section>
+
+<!-- ===== FEATURES DETAIL GRID ===== -->
+<section class="fdetail-section" id="solutions">
+  <div class="fdetail-inner">
+
+    <!-- Left dark card: Quantum-Safe Communication -->
+    <div class="fd-card fd-dark reveal-up">
+      <div class="fd-tag">Quantum-Safe Communication</div>
+      <p>End-to-end encrypted by design with post-quantum cryptography.</p>
+      <div class="fd-enc-ui">
+        <div class="fdu-row">
+          <div class="fdu-icon">&#128274;</div>
+          <div class="fdu-text">
+            <div class="fdu-label">ML-KEM</div>
+            <div class="fdu-status">&#10003; Verified</div>
+          </div>
+        </div>
+        <div class="fdu-chip">AES-256-GCM Encryption</div>
+        <div class="fdu-dots">
+          <span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Center: Big text -->
+    <div class="fd-center reveal-up delay-1">
+      <h2 class="fd-big-title">BUILT FOR A<br/><span class="fd-accent">QUANTUM-<br/>SECURE<br/>FUTURE</span></h2>
+      <div class="fd-sub-label">Quantum-Safe<br/>Communication Layer</div>
+      <p class="fd-sub-desc">Secure your infrastructure with post-quantum cryptography built for the future.</p>
+      <div class="fd-mesh">
+        <canvas id="fdMeshCanvas"></canvas>
+      </div>
+    </div>
+
+    <!-- Right: two light cards -->
+    <div class="fd-right-col">
+      <!-- Secure Data Exchange -->
+      <div class="fd-card fd-light reveal-up delay-1">
+        <div class="fd-tag-dark">Secure Data Exchange</div>
+        <p class="fd-p-dark">Protect data in transit and at rest with quantum-safe protocols.</p>
+        <div class="fd-layers">
+          <div class="fd-layer l1"></div>
+          <div class="fd-layer l2"></div>
+          <div class="fd-layer l3"></div>
+          <div class="fd-layer-icon">&#128274;</div>
+        </div>
+      </div>
+
+      <!-- Enterprise-Grade Security -->
+      <div class="fd-card fd-light reveal-up delay-2">
+        <div class="fd-tag-dark">Enterprise-Grade Security</div>
+        <p class="fd-p-dark">Compliance-ready, auditable and built for trust at scale.</p>
+        <div class="fd-badges">
+          <div class="fd-badge"><div class="fdb-icon">&#9989;</div><span>Compliant</span></div>
+          <div class="fd-badge"><div class="fdb-icon">&#128203;</div><span>Auditable</span></div>
+          <div class="fd-badge"><div class="fdb-icon">&#128200;</div><span>Scalable</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== TRUSTED TICKER ===== -->
+<section class="ticker-section">
+  <p class="ticker-label">Trusted by industry leaders worldwide</p>
+  <div class="ticker-wrap">
+    <div class="ticker-track">
+      <span>&#127970; First National Bank</span>
+      <span>&#127973; MediCore Systems</span>
+      <span>&#127963; GovSecure Agency</span>
+      <span>&#9889; PowerGrid Networks</span>
+      <span>&#127758; TeleComm Global</span>
+      <span>&#128138; PharmaTech Inc</span>
+      <span>&#128640; AeroDefense Ltd</span>
+      <span>&#128302; QuantumResearch Co</span>
+      <span>&#127970; First National Bank</span>
+      <span>&#127973; MediCore Systems</span>
+      <span>&#127963; GovSecure Agency</span>
+      <span>&#9889; PowerGrid Networks</span>
+      <span>&#127758; TeleComm Global</span>
+      <span>&#128138; PharmaTech Inc</span>
+      <span>&#128640; AeroDefense Ltd</span>
+      <span>&#128302; QuantumResearch Co</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MOBILE APP SECTION ===== -->
+<section class="app-section" id="app">
+  <div class="app-inner">
+    <!-- Phone mockup -->
+    <div class="app-phone reveal-left">
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-body">
+          <div class="phone-header-row">
+            <span class="ph-logo">&#128272; QSCL</span>
+            <span class="ph-secure">Secure</span>
+          </div>
+          <div class="ph-title">Quantum-Safe Communication Suite</div>
+          <div class="ph-features">
+            <div class="ph-feat">&#128272; Quantum-Safe Encryption</div>
+            <div class="ph-feat">&#128273; Secure Key Exchange</div>
+            <div class="ph-feat">&#128202; Post-Quantum Algorithms</div>
+            <div class="ph-feat">&#128737; End-to-End Security</div>
+            <div class="ph-feat">&#128225; Secure Key Management</div>
+            <div class="ph-feat">&#128274; Securing Communications</div>
+          </div>
+          <div class="ph-status"><span class="ph-dot"></span> All systems secure</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- App feature cards -->
+    <div class="app-cards">
+      <div class="app-card reveal-up">
+        <div class="ac-head"><span class="ac-icon">&#127963;</span><h3>Trusted by organizations worldwide</h3></div>
+        <p>Fortune 500 companies and government agencies choose QSCL for security without compromise.</p>
+        <div class="ac-tags"><span>Finance</span><span>Healthcare</span><span>Government</span><span>Energy</span></div>
+      </div>
+      <div class="app-card reveal-up delay-1">
+        <div class="ac-head"><span class="ac-icon">&#128737;</span><h3>End-to-End Quantum-Safe Communication</h3></div>
+        <p>Secure every message, every handshake, every connection across every channel.</p>
+        <div class="ac-stat">No weak links</div>
+      </div>
+      <div class="app-card reveal-up delay-2">
+        <div class="ac-head"><span class="ac-icon">&#9200;</span><h3>24/7 Real-Time Threat Monitoring</h3></div>
+        <p>Our security monitors and AI analytics work around the clock to detect threats in real time.</p>
+        <div class="ac-monitor">
+          <span class="acm-dot"></span>Normal
+          <span class="acm-dot"></span>Protected
+          <span class="acm-dot"></span>Monitored
+        </div>
+      </div>
+      <div class="app-card reveal-up delay-3">
+        <div class="ac-head"><span class="ac-icon">&#128187;</span><h3>Developer-First Platform</h3></div>
+        <p>Easily integrate QSCL SDKs and APIs with well-documented tools and simple workflows.</p>
+        <code class="ac-code">npm install @qscl/sdk</code>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== QUANTUM READY ===== -->
+<section class="qr-section">
+  <canvas id="qrCanvas"></canvas>
+  <div class="qr-inner">
+    <div class="section-badge">NIST PQC Compliant</div>
+    <h2 class="qr-title">QUANTUM<br/><span class="qr-accent">READY</span></h2>
+    <p class="qr-desc">Build quantum-safe apps today. Join thousands of developers and enterprises already protected.</p>
+    <div class="qr-actions">
+      <a href="#" class="btn-hero">GET STARTED &#8594;</a>
+      <a href="#" class="btn-ghost-dark">Read Whitepaper</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GET STARTED / NEWSLETTER ===== -->
+<section class="gs-section">
+  <div class="gs-inner">
+    <div class="gs-left reveal-left">
+      <div class="gs-icon">&#127807;</div>
+      <h3>Step updated with QSCL</h3>
+      <p>Get security updates, product announcements, and developer resources delivered to your inbox.</p>
+      <form class="gs-form" id="gsForm">
+        <input type="email" placeholder="Enter your email" id="gsEmail" />
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+    </div>
+    <div class="gs-right reveal-right">
+      <div class="gs-icon">&#128302;</div>
+      <h3>New to QSCL?</h3>
+      <p>Explore our comprehensive documentation with detailed API references, SDK guides and integration tutorials.</p>
+      <a href="#" class="btn-gs-outline">Start Building &#8594;</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo">
+        <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+          <path d="M16 2L28 8V24L16 30L4 24V8Z" stroke="#4F46E5" stroke-width="2" fill="none"/>
+          <path d="M16 8L22 11V21L16 24L10 21V11Z" fill="#4F46E5" opacity="0.7"/>
+          <circle cx="16" cy="16" r="3" fill="#818CF8"/>
+        </svg>
+        <div class="logo-wordmark">
+          <span class="logo-qscl">QSCL</span>
+          <span class="logo-sub">BY NAMO LABS</span>
+        </div>
+      </a>
+      <p>Quantum-Safe Communication Layer &mdash; securing the future of digital communication.</p>
+      <div class="footer-socials">
+        <a href="#" class="fsoc">X</a>
+        <a href="#" class="fsoc">in</a>
+        <a href="#" class="fsoc">GH</a>
+        <a href="#" class="fsoc">DC</a>
+      </div>
+    </div>
+    <div class="footer-cols">
+      <div class="fcol"><h4>Platform</h4><a href="#">Encryption SDK</a><a href="#">Key Management</a><a href="#">Secure Channels</a><a href="#">Use Cases</a><a href="#">Status</a></div>
+      <div class="fcol"><h4>Resources</h4><a href="#">Blog</a><a href="#">Whitepaper</a><a href="#">Security Docs</a><a href="#">API Reference</a><a href="#">Support</a></div>
+      <div class="fcol"><h4>Company</h4><a href="#">About Us</a><a href="#">Careers</a><a href="#">Contact</a><a href="#">Press Kit</a></div>
+      <div class="fcol"><h4>Connect</h4><a href="#">Twitter / X</a><a href="#">LinkedIn</a><a href="#">GitHub</a><a href="#">Discord</a><a href="#">Newsletter</a></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 QSCL Labs. All rights reserved.</p>
+    <div class="fbl"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Cookie Policy</a></div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
